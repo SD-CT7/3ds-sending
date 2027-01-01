@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 2
+    "revision": 3
   },
   "storeContent": [
     {
@@ -19,6 +19,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code.ips",
           "output": "sdmc:/code.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "race.szs",
+        "author": "SD-CT7",
+        "version": "2605873"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/race.szs",
+          "output": "sdmc:/race.szs",
           "message": "Downloading..."
         }
       ]
