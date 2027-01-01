@@ -5,27 +5,20 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 1
+    "revision": 2
   },
   "storeContent": [
     {
-      "info": { "title": "code.ips", "author": "SD-CT7", "version": "1" },
+      "info": {
+        "title": "code.ips",
+        "author": "SD-CT7",
+        "version": "d98fa26"
+      },
       "Download": [
         {
           "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/code.ips",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code.ips",
           "output": "sdmc:/code.ips",
-          "message": "Downloading..."
-        }
-      ]
-    },
-    {
-      "info": { "title": "race.szs", "author": "SD-CT7", "version": "1" },
-      "Download": [
-        {
-          "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/race.szs",
-          "output": "sdmc:/race.szs",
           "message": "Downloading..."
         }
       ]
