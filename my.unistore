@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 11
+    "revision": 12
   },
   "storeContent": [
     {
@@ -27,7 +27,7 @@
       "info": {
         "title": "code.ips",
         "author": "SD-CT7",
-        "version": "5df23fc"
+        "version": "31ec0e9"
       },
       "Download": [
         {
