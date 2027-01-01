@@ -9,12 +9,12 @@
   },
   "storeContent": [
     {
-      "info": { "title": "race.szs", "author": "SD-CT7", "version": "1" },
+      "info": { "title": "code.ips", "author": "SD-CT7", "version": "1" },
       "Download": [
         {
           "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/race.szs",
-          "output": "sdmc:/race.szs",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/code.ips",
+          "output": "sdmc:/code.ips",
           "message": "Downloading..."
         }
       ]
