@@ -1,20 +1,20 @@
 {
   "storeInfo": {
     "title": "My Files",
-    "author": "USER",
+    "author": "SD-CT7",
     "file": "my.unistore",
-    "url": "https://raw.githubusercontent.com/USER/3ds/main/my.unistore",
+    "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
     "revision": 1
   },
   "storeContent": [
     {
-      "info": { "title": "test.zip", "author": "USER", "version": "1" },
+      "info": { "title": "code.ips", "author": "SD-CT7", "version": "1" },
       "Download": [
         {
           "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/USER/3ds/main/test.zip",
-          "output": "sdmc:/test.zip",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/code.ips",
+          "output": "sdmc:/code.ips",
           "message": "Downloading..."
         }
       ]
