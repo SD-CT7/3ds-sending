@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 8
+    "revision": 9
   },
   "storeContent": [
     {
@@ -19,6 +19,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/STRM_CN_TOAD_CIRCUIT_F.bcstm",
           "output": "sdmc:/STRM_CN_TOAD_CIRCUIT_F.bcstm",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 3.ips",
+        "author": "SD-CT7",
+        "version": "5df23fc"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%203.ips",
+          "output": "sdmc:/code 3.ips",
           "message": "Downloading..."
         }
       ]
