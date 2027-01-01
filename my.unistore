@@ -5,14 +5,14 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 7
+    "revision": 8
   },
   "storeContent": [
     {
       "info": {
         "title": "STRM_CN_TOAD_CIRCUIT_F.bcstm",
         "author": "SD-CT7",
-        "version": "5973e50"
+        "version": "103c7b9"
       },
       "Download": [
         {
