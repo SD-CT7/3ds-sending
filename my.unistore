@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 6
+    "revision": 7
   },
   "storeContent": [
     {
@@ -25,15 +25,15 @@
     },
     {
       "info": {
-        "title": "code 2.ips",
+        "title": "code.ips",
         "author": "SD-CT7",
         "version": "9a57927"
       },
       "Download": [
         {
           "type": "downloadFile",
-          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%202.ips",
-          "output": "sdmc:/code 2.ips",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code.ips",
+          "output": "sdmc:/code.ips",
           "message": "Downloading..."
         }
       ]
