@@ -18,6 +18,17 @@
           "message": "Downloading..."
         }
       ]
+    },
+    {
+      "info": { "title": "code.ips", "author": "SD-CT7", "version": "1" },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/code.ips",
+          "output": "sdmc:/code.ips",
+          "message": "Downloading..."
+        }
+      ]
     }
   ]
 }
