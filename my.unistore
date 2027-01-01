@@ -5,14 +5,29 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 3
+    "revision": 4
   },
   "storeContent": [
     {
       "info": {
+        "title": "STRM_CN_TOAD_CIRCUIT_F.bcstm",
+        "author": "SD-CT7",
+        "version": "5973e50"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/STRM_CN_TOAD_CIRCUIT_F.bcstm",
+          "output": "sdmc:/STRM_CN_TOAD_CIRCUIT_F.bcstm",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
         "title": "code.ips",
         "author": "SD-CT7",
-        "version": "d98fa26"
+        "version": "2611878"
       },
       "Download": [
         {
