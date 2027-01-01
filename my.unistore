@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 16
+    "revision": 17
   },
   "storeContent": [
     {
@@ -49,6 +49,36 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%203.ips",
           "output": "sdmc:/code 3.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 4.ips",
+        "author": "SD-CT7",
+        "version": "d02f495"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%204.ips",
+          "output": "sdmc:/code 4.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 5.ips",
+        "author": "SD-CT7",
+        "version": "f51a07e"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%205.ips",
+          "output": "sdmc:/code 5.ips",
           "message": "Downloading..."
         }
       ]
