@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 23
+    "revision": 24
   },
   "storeContent": [
     {
@@ -169,6 +169,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%209.ips",
           "output": "sdmc:/code 9.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "ctr_dash.bcsar 2",
+        "author": "SD-CT7",
+        "version": "9976589"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/ctr_dash.bcsar%202",
+          "output": "sdmc:/ctr_dash.bcsar 2",
           "message": "Downloading..."
         }
       ]
