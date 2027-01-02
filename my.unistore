@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 22
+    "revision": 23
   },
   "storeContent": [
     {
@@ -34,6 +34,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%2010.ips",
           "output": "sdmc:/code 10.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 12.ips",
+        "author": "SD-CT7",
+        "version": "319f118"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%2012.ips",
+          "output": "sdmc:/code 12.ips",
           "message": "Downloading..."
         }
       ]
