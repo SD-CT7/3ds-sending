@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 19
+    "revision": 20
   },
   "storeContent": [
     {
@@ -109,6 +109,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%207.ips",
           "output": "sdmc:/code 7.ips",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 8.ips",
+        "author": "SD-CT7",
+        "version": "86b5770"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%208.ips",
+          "output": "sdmc:/code 8.ips",
           "message": "Downloading..."
         }
       ]
