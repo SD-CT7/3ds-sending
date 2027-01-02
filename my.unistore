@@ -5,7 +5,7 @@
     "file": "my.unistore",
     "url": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/my.unistore",
     "version": 3,
-    "revision": 21
+    "revision": 22
   },
   "storeContent": [
     {
@@ -19,6 +19,21 @@
           "type": "downloadFile",
           "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/STRM_CN_TOAD_CIRCUIT_F.bcstm",
           "output": "sdmc:/STRM_CN_TOAD_CIRCUIT_F.bcstm",
+          "message": "Downloading..."
+        }
+      ]
+    },
+    {
+      "info": {
+        "title": "code 10.ips",
+        "author": "SD-CT7",
+        "version": "d15c2b8"
+      },
+      "Download": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/SD-CT7/3ds-sending/main/files/code%2010.ips",
+          "output": "sdmc:/code 10.ips",
           "message": "Downloading..."
         }
       ]
